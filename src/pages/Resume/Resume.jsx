@@ -1,7 +1,7 @@
 import React from 'react';
 import { FaBookReader, FaRegBookmark } from "react-icons/fa";
 import TimelineItem from './TimelineItem';
-import SkillItem from './SkillItem';
+
 
 const Resume = () => {
   return (
@@ -19,20 +19,16 @@ const Resume = () => {
         </div>
         <ol className="timeline-list">
           <TimelineItem
-            title="University school of the arts"
-            date="2007 — 2008"
-            description="Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur."
+            title="University of calicut"
+            date="2020— 2023"
+            description="Completed BCA from the University of Calicut at CHMK Government College, Tanur,."
           />
           <TimelineItem
-            title="New york academy of art"
-            date="2006 — 2007"
-            description="Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est omnis."
+            title="Higher Secondary "
+            date="2018 — 2020"
+            description=" completed Higher Secondary education with a focus on computer commerce.."
           />
-          <TimelineItem
-            title="High school of art and design"
-            date="2002 — 2004"
-            description="Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur magni dolores eos."
-          />
+          
         </ol>
       </div>
 
@@ -44,33 +40,30 @@ const Resume = () => {
           <h3 className="h3">Experience</h3>
         </div>
         <ol className="timeline-list">
-          <TimelineItem
-            title="Creative director"
-            date="2015 — Present"
-            description="Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas molestias exceptur."
+        <TimelineItem
+            title="Project guid cum trainer "
+            date="2025-prsent"
+            description="Currently working as a Project Guide cum Trainer at Right Soft Options, mentoring and guiding students in full-stack web development projects using the MERN stack. Responsible for training on technologies including React.js, Node.js, Express.js, and MongoDB, while ensuring the design and implementation of scalable web application solutions. Focused on providing technical guidance, code reviews, and best practices for project development."
           />
           <TimelineItem
-            title="Art director"
-            date="2013 — 2015"
-            description="Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur."
+            title="Software Developer "
+            date="2024 — 2025(6 months)"
+            description="Worked as a Software Developer at Mashuptech, specializing in full-stack web development using the MERN stack. Focused on designing and implementing scalable web application solutions with expertise in React.js, Node.js, Express.js, and MongoDB. Contributed to developing dynamic user interfaces and robust backend services while ensuring code quality and performance optimization"
           />
           <TimelineItem
-            title="Web designer"
-            date="2010 — 2013"
-            description="Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et quas molestias exceptur."
+            title="Software Developer  Cum Trainer"
+            date="2023 — 2024(9 months)"
+            description="Software Developer cum Trainer at Futuro IT Solutions, responsible for developing full-stack applications and delivering technical training. Previously worked as a MERN Stack Intern at Sofftronics Calicut, gaining hands-on experience in web development and project management.."
+          />
+          <TimelineItem
+            title="software developer intern"
+            date="2023 — 2024(6 month)"
+            description="Completed a 6-month internship as a MERN Stack Intern at Sofftronics Calicut, where I gained hands-on experience in developing and maintaining web applications using MongoDB, Express.js, React.js, and Node.js."
           />
         </ol>
       </div>
 
-      <div className="skill">
-        <h3 className="h3 skills-title">My skills</h3>
-        <ul className="skills-list content-card">
-          <SkillItem title="Web design" value={80} />
-          <SkillItem title="Graphic design" value={70} />
-          <SkillItem title="Branding" value={90} />
-          <SkillItem title="WordPress" value={50} />
-        </ul>
-      </div>
+      
     </section>
   );
 };

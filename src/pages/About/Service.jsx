@@ -9,6 +9,9 @@ const Service = ({ title, icon, description }) => {
       <div className="service-content-box">
         <h4 className="h4 service-item-title">{title}</h4>
         <p className="service-item-text">{description}</p>
+          
+          
+          
       </div>
     </li>
   );

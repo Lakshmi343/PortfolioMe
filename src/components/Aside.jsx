@@ -1,20 +1,15 @@
-import { GiCalendar, GiClawSlashes, GiMailbox, GiMayanPyramid, GiPhone } from "react-icons/gi";
+import { GiCalendar, GiClawSlashes, GiMailbox, GiMayanPyramid, GiPhone, } from "react-icons/gi";
+import { FaGithub ,FaLinkedin } from "react-icons/fa";
 
 const Aside = () => {
   return (
     <aside className="sidebar">
         <div className="sidebar-info">
-          <figure className="avatar-box">
-            <img
-              src={"/images/mamun.jpg"}
-              alt="Richard hanrick"
-              width="80"
-            />
-          </figure>
+         
 
           <div className="info-content">
             <h1 className="name" title="Richard hanrick">
-              Md AL Mamun
+             lakshmi .k
             </h1>
 
             <p className="title">Web developer</p>
@@ -40,8 +35,8 @@ const Aside = () => {
               <div className="contact-info">
                 <p className="contact-title">Email</p>
 
-                <a href="mailto:richard@example.com" className="contact-link">
-                  richard@example.com
+                <a href="lakshminairkalleri@gmail.com" className="contact-link">
+                 lakshminairkalleri@gmail.com
                 </a>
               </div>
             </li>
@@ -55,36 +50,41 @@ const Aside = () => {
                 <p className="contact-title">Phone</p>
 
                 <a href="tel:+12133522795" className="contact-link">
-                  +1 (213) 352-2795
+                 9567624215
                 </a>
               </div>
             </li>
 
             <li className="contact-item">
               <div className="icon-box">
-                <GiCalendar/>
+                
+                
+              <FaGithub />
                
               </div>
 
               <div className="contact-info">
-                <p className="contact-title">Birthday</p>
-
-                <time dateTime="1982-06-23">June 23, 1982</time>
+              <a href="https://github.com/Lakshmi343" className="contact-link">
+              Lakshmi343
+                </a>
               </div>
             </li>
 
             <li className="contact-item">
               <div className="icon-box">
-                <GiMayanPyramid/>
-                <ion-icon name="location-outline"></ion-icon>
+                
+                
+              <FaLinkedin />
+               
               </div>
 
               <div className="contact-info">
-                <p className="contact-title">Location</p>
-
-                <address>Sacramento, California, USA</address>
+              <a href="https://www.linkedin.com/in/lakshmi-k-50a916282/" className="contact-link">
+             lakshmi.k
+                </a>
               </div>
             </li>
+           
           </ul>
 
           <div className="separator"></div>
