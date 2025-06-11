@@ -1,33 +1,45 @@
-
-
 :root {
-
-  /**
-   * colors
-   */
-
-  /* gradient */
-
   --bg-gradient-onyx: linear-gradient(
     to bottom right, 
-    hsl(0, 0%, 95%) 3%, 
-    hsl(0, 0%, 92%) 97%
+    hsl(180, 50%, 96%) 3%, 
+    hsl(200, 40%, 92%) 97%
   );
   --bg-gradient-jet: linear-gradient(
     to bottom right, 
-    hsla(240, 21%, 95%, 0.251) 0%, 
-    hsla(240, 33%, 98%, 0) 100%
-  ), hsl(240, 2%, 13%);
-  --bg-gradient-yellow-1: linear-gradient(
+    hsla(210, 70%, 60%, 0.3) 0%, 
+    hsla(210, 50%, 90%, 0) 100%
+  ), hsl(220, 15%, 15%);
+  --bg-gradient-accent-1: linear-gradient(
     to bottom right, 
-    hsl(45, 100%, 71%) 0%, 
-    hsla(36, 100%, 69%, 0) 50%
+    hsl(190, 100%, 65%) 0%, 
+    hsla(190, 100%, 65%, 0) 50%
   );
-  --bg-gradient-yellow-2: linear-gradient(
+  --bg-gradient-accent-2: linear-gradient(
     135deg, 
-    hsla(45, 100%, 71%, 0.251) 0%, 
-    hsla(35, 100%, 68%, 0) 59.86%
-  ), hsl(240, 2%, 13%);
+    hsla(190, 100%, 65%, 0.3) 0%, 
+    hsla(190, 100%, 60%, 0) 60%
+  ), hsl(220, 15%, 15%);
+
+
+  --jet: hsl(0, 0%, 22%);
+  --onyx: hsl(240, 1%, 17%);
+  --eerie-black-1: hsl(240, 2%, 13%);
+  --eerie-black-2: rgb(11, 17, 32);
+  --smoky-black: rgb(15, 23, 42);
+  --white-1: hsl(0, 0%, 100%);
+  --white-2: hsl(0, 0%, 98%);
+  --light-gray: hsl(0, 0%, 84%);
+  --light-gray-70: hsla(0, 0%, 84%, 0.7);
+
+
+  --accent-primary: #6366f1;
+  --accent-secondary: hsl(210, 100%, 65%);
+  --orange-yellow-crayola: rgb(56, 189, 248);
+  --vegas-gold: hsl(45, 54%, 58%);
+  --bittersweet-shimmer: hsl(15, 100%, 50%);
+  --error-red: hsl(15, 100%, 50%);
+
+
   --border-gradient-onyx: linear-gradient(
     to bottom right, 
     hsl(0, 0%, 25%) 0%, 
@@ -35,35 +47,11 @@
   );
   --text-gradient-yellow: linear-gradient(
     to right, 
-    rgb(56 189 248)
+    rgb(56, 189, 248)
   );
 
-  /* solid */
-
-  --jet: hsl(0, 0%, 22%);
-  --onyx: hsl(240, 1%, 17%);
-  --eerie-black-1: hsl(240, 2%, 13%);
-  /* --eerie-black-2: hsl(240, 2%, 12%); */
-  --eerie-black-2: rgb(11 17 32);
-  /* --smoky-black: hsl(0, 0%, 7%); */
-  --smoky-black: rgb(15 23 42);
-  --white-1: hsl(0, 0%, 100%);
-  --white-2: hsl(0, 0%, 98%);
-  /* --orange-yellow-crayola: hsl(45, 100%, 72%); */
-  --orange-yellow-crayola: rgb(56 189 248);
-  --vegas-gold: hsl(45, 54%, 58%);
-  --light-gray: hsl(0, 0%, 84%);
-  --light-gray-70: hsla(0, 0%, 84%, 0.7);
-  --bittersweet-shimmer: hsl(15, 100%, 50%);
-
-  /**
-   * typography
-   */
-
-  /* font-family */
   --ff-poppins: 'Poppins', sans-serif;
 
-  /* font-size */
   --fs-1: 24px;
   --fs-2: 18px;
   --fs-3: 17px;
@@ -73,38 +61,22 @@
   --fs-7: 13px;
   --fs-8: 11px;
 
-  /* font-weight */
   --fw-300: 300;
   --fw-400: 400;
   --fw-500: 500;
   --fw-600: 600;
 
-  /**
-   * shadow
-   */
-  
   --shadow-1: -4px 8px 24px hsla(0, 0%, 0%, 0.25);
   --shadow-2: 0 16px 30px hsla(0, 0%, 0%, 0.25);
   --shadow-3: 0 16px 40px hsla(0, 0%, 0%, 0.25);
   --shadow-4: 0 25px 50px hsla(0, 0%, 0%, 0.15);
   --shadow-5: 0 24px 80px hsla(0, 0%, 0%, 0.25);
 
-  /**
-   * transition
-   */
 
   --transition-1: 0.25s ease;
   --transition-2: 0.5s ease-in-out;
-
 }
 
-
-
-
-
-/*-----------------------------------*\
-  #RESET
-\*-----------------------------------*/
 
 *, *::before, *::after {
   margin: 0;
@@ -146,16 +118,10 @@ body { background: var(--smoky-black); }
 
 
 
-
-
-/*-----------------------------------*\
-  #REUSED STYLE
-\*-----------------------------------*/
-
 .sidebar,
 article {
   background: var(--eerie-black-2);
-  /* border: 1px solid var(--jet); */
+
   border-radius: 20px;
   padding: 15px;
   box-shadow: var(--shadow-1);
@@ -164,7 +130,7 @@ article {
 
 section{
   background: var(--eerie-black-2);
-  /* border: 1px solid var(--jet); */
+
   padding: 15px;
   border-radius: 20px;
 }
@@ -1132,6 +1098,40 @@ textarea.form-input::-webkit-resizer { display: none; }
 .form-btn:disabled:hover::before { background: var(--bg-gradient-jet); }
 
 
+.resume-btn {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  background: rgb(37, 40, 58);
+  color: var(--white-1);
+  font-size: var(--fs-6);
+  font-weight: 600;
+  text-transform: capitalize;
+  border-radius: 14px;
+  box-shadow: var(--shadow-3);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+  width: auto;
+  min-width: 140px;
+  height: 44px;
+  z-index: 1;
+  text-decoration: none; /* Ensure link looks like a button */
+}
+
+/* Hover effect */
+.resume-btn:hover,
+.resume-btn:focus {
+  background: rgb(25, 23, 34);
+
+  outline: none;
+}
+
+/* Active state */
 
 
 

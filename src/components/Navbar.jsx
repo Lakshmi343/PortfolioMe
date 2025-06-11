@@ -17,7 +17,11 @@ const Navbar = () => {
       </li>
 
 
-    
+     <li className="navbar-item">
+        <NavLink to="/portfolio" className="navbar-link" data-nav-link>
+          Resume
+        </NavLink>
+      </li>
 
       <li className="navbar-item">
         <NavLink to="/contact" className="navbar-link" data-nav-link>

@@ -2,14 +2,13 @@ import  { useState, useEffect } from 'react';
 import { FaRegEye } from 'react-icons/fa';
 
 const Portfolio = () => {
-  // State to store project data and filtered projects
+
   const [projects, setProjects] = useState([]);
   const [filteredProjects, setFilteredProjects] = useState([]);
 
-  // State to store the selected category
+
   const [selectedCategory, setSelectedCategory] = useState('All');
 
-  // Load project data from projects.json
   useEffect(() => {
     fetch('/projects.json')
       .then(response => response.json())
