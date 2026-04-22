@@ -1,62 +1,104 @@
 [
-    {
-      "id": 1,
-      "title": "E-commerce",
-      "category": "Web development",
-      "image": "images/project-1.jpg"
-    },
-    {
-      "id": 2,
-      "title": "FundHarbour",
-      "category": "Web development",
-      "image": "images/project-2.png"
-    },
-    {
-      "id": 3,
-      "title": "CrimeRecorde Anyayiztaion",
-      "category": "Web development",
-      "image": "images/project-3.jpg"
-    },
-    {
-      "id": 4,
-      "title": "OrganDonation",
-      "category": "Web development",
-      "image": "images/project-3.jpg"
-    },
-    {
-      "id": 5,
-      "title": "virtual event platforms",
-      "category": "Web development",
-      "image": "images/project-5.png"
-    },
-    {
-      "id": 6,
-      "title": "task management tools,",
-      "category": "Web development",
-      "image": "images/project-6.png"
-    },
-    {
-      "id": 7,
-      "title": "hardware store automation",
-      "category": "Web development",
-      "image": "images/project-7.png"
-    },
-    {
-      "id": 8,
-      "title": "rental analytics",
-      "category": "Web development",
-      "image": "images/project-8.jpg"
-    },
-    {
-      "id": 9,
-      "title": "freelance marketplaces",
-      "category": "Web development",
-      "image": "images/project-9.png"
-    },
-    {
-      "id":10,
-      "title":" MaterMoney Website",
-      "category":"Web development"
-    }
-  ]
-  
+  {
+    "id": 1,
+    "title": "JobKitty.in",
+    "category": "Web Development",
+    "description": "A job portal connecting candidates and employers, enabling job search, applications, and recruitment management in one platform."
+  },
+  {
+    "id": 2,
+    "title": "Intern Training Metering App",
+    "category": "Application",
+    "description": "An application to manage intern training activities, track progress, and improve communication between trainers and interns."
+  },
+  {
+    "id": 3,
+    "title": "MaterMoney Website",
+    "category": "Web Development",
+    "description": "A web platform with Python API integration for financial monitoring, where I contributed to the frontend development."
+  },
+  {
+    "id": 4,
+    "title": "Investment Hospital",
+    "category": "Web Development",
+    "description": "A medical crowdfunding platform that allows users to raise and donate funds for healthcare needs."
+  },
+  {
+    "id": 5,
+    "title": "Temple Seva Portal",
+    "category": "Web Development",
+    "description": "A digital platform for devotees to book temple services, offerings, and visit schedules online."
+  },
+  {
+    "id": 6,
+    "title": "Restaurant Management Software",
+    "category": "Application",
+    "description": "An application to streamline daily restaurant operations such as order management, billing, and inventory tracking."
+  },
+  {
+    "id": 7,
+    "title": "BookMyStills",
+    "category": "Web Development",
+    "description": "A photographer booking platform that connects users with professional photographers for events and shoots."
+  },
+  {
+    "id": 8,
+    "title": "Crime Reporting Portal",
+    "category": "Application",
+    "description": "An academic security project that enables users to report crimes online and track complaint status."
+  },
+  {
+    "id": 9,
+    "title": "Donation App",
+    "category": "Web Development",
+    "description": "A simple funding application designed to collect and manage donations for various causes."
+  },
+  {
+    "id": 10,
+    "title": "Freelance Marketplace",
+    "category": "Web Development",
+    "description": "A platform where clients and freelancers can connect, post projects, and collaborate on work."
+  },
+  {
+    "id": 11,
+    "title": "Rental Platform",
+    "category": "Web Development",
+    "description": "A full-stack web application for listing and booking rental properties or items."
+  },
+  {
+    "id": 12,
+    "title": "Task Manager",
+    "category": "Application",
+    "description": "A productivity tool to create, manage, and track daily tasks efficiently."
+  },
+  {
+    "id": 13,
+    "title": "E-Commerce Module",
+    "category": "Web Development",
+    "description": "A complete online shopping system with product listing, cart, and order management features."
+  },
+  {
+    "id": 14,
+    "title": "ICMS",
+    "category": "Application",
+    "description": "An integrated college management system to manage student records, academic activities, and administrative tasks."
+  },
+  {
+    "id": 15,
+    "title": "CAIMS",
+    "category": "Application",
+    "description": "A college asset and inventory management system to track resources and manage allocation efficiently."
+  },
+  {
+    "id": 16,
+    "title": "ServicesHub",
+    "category": "Web Development",
+    "description": "A platform to book daily wage workers based on location, making it easier to find local services."
+  },
+  {
+    "id": 17,
+    "title": "QuickFixSort",
+    "category": "Web Development",
+    "description": "An SOS alert and complaint registration system that works based on district-level emergency response."
+  }
+]

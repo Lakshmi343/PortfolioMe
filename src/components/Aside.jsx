@@ -9,10 +9,10 @@ const Aside = () => {
 
           <div className="info-content">
             <h1 className="name" title="Richard hanrick">
-             lakshmi .k
+             Lakshmi.k
             </h1>
 
-            <p className="title">Web developer</p>
+            <p className="title">FULl STACK DEVELOPER </p>
           </div>
 
           <button className="info_more-btn" data-sidebar-btn>

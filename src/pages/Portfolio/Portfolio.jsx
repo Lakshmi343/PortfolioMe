@@ -1,4 +1,4 @@
-import  { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { FaRegEye } from 'react-icons/fa';
 
 const Portfolio = () => {
@@ -38,7 +38,7 @@ const Portfolio = () => {
 
       {/* Filter buttons */}
       <ul className="filter-list">
-        {['All', 'Web design', 'Applications', 'Web development'].map(category => (
+        {['All', 'Application', 'Web Development'].map(category => (
           <li className="filter-item" key={category}>
             <button
               className={category === selectedCategory ? 'active' : ''}
@@ -63,13 +63,22 @@ const Portfolio = () => {
             >
               <a href="#">
                 <figure className="project-img">
-                  <div className="project-item-icon-box">
-                    <FaRegEye />
-                  </div>
-                  <img src={project.image} alt={project.title} loading="lazy" />
+                  {project.image ? (
+                    <img src={project.image} alt={project.title} loading="lazy" />
+                  ) : (
+                    <div className="project-placeholder">
+                      <div className="placeholder-title">{project.title}</div>
+                      <div className="placeholder-category">{project.category}</div>
+                      {project.description && <div className="placeholder-description">{project.description}</div>}
+                    </div>
+                  )}
                 </figure>
-                <h3 className="project-title">{project.title}</h3>
-                <p className="project-category">{project.category}</p>
+                {project.image && (
+                  <>
+                    <h3 className="project-title">{project.title}</h3>
+                    <p className="project-category">{project.category}</p>
+                  </>
+                )}
               </a>
             </li>
           ))}
